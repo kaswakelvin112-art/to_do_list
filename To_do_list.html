@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="receipts.png" />
+    <meta name="theme-color" content="#0d6efd" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ephesis&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="To_do_list.css">
+    <title>To do list</title>
+<body>
+    <div class="app">
+        <h1 class="main-heading">To <span class="main">Do</span> List📜</h1>
+        <section class="input-area">
+            <input id="inputText" type="text" placeholder="Enter task" >
+            <p id="warning">Please! You must enter a task</p>
+            <button id="addBtn">Add Task</button>
+        </section>
+
+        <h2>Tasks</h2>
+
+        <section class="searchArea">
+            <input id="searchText" type="text" placeholder="search task ...">
+            <svg id="searchBtn" xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><path d="M456.69,421.39,362.6,327.3a173.81,173.81,0,0,0,34.84-104.58C397.44,126.38,319.06,48,222.72,48S48,126.38,48,222.72s78.38,174.72,174.72,174.72A173.81,173.81,0,0,0,327.3,362.6l94.09,94.09a25,25,0,0,0,35.3-35.3ZM97.92,222.72a124.8,124.8,0,1,1,124.8,124.8A124.95,124.95,0,0,1,97.92,222.72Z"/></svg>
+        </section>
+
+        <section class="filter-area">
+            <div>
+                <input id="allBtn" type="radio" name="filter" >
+                <label for="allBtn">All Tasks</label>
+            </div>
+            <div>
+                <input type="radio" id="doneBtn" name="filter">
+                <label for="doneBtn">Done</label>
+            </div>
+            <div>
+                <input type="radio" id="pendingBtn" name="filter">
+                <label for="pendingBtn">Pending</label>
+            </div>
+        </section>
+        <div class="taskArea">
+            <ul id="taskList"></ul>
+        </div>
+    </div>
+    <script type="text/javascript" src="To_do_list.js"></script>
+</body>
+</html>
